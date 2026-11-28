@@ -21,12 +21,12 @@ Currently **Software Development Engineer (Backend), Data Platform** at [Tracxn]
 
 ### 🛠 Projects
 
-**[Kafka DLQ Manager](https://github.com/Surakattula-Rohith/dlq-manager)**
-Open-source tool to browse, analyze and replay failed Kafka messages. Safe one-time replay under concurrent operators, ~8× faster paging with pooled consumers, 200+ tests, one-command Docker start.
+**[Kafka DLQ Manager](https://github.com/Surakattula-Rohith/dlq-manager)**<br>
+Open-source tool to browse, analyze and replay failed Kafka messages. Safe one-time replay under concurrent operators, ~8× faster paging with pooled consumers, 200+ tests, one-command Docker start.<br>
 `Java 21` `Spring Boot` `Kafka` `PostgreSQL` `React`
 
-**[Issue Triage Bot](https://github.com/Surakattula-Rohith/issue-triage-bot)**
-Triages GitHub issues with a local LLM: pulls out key facts, finds likely duplicates with vector search, and suggests labels.
+**[Issue Triage Bot](https://github.com/Surakattula-Rohith/issue-triage-bot)**<br>
+Triages GitHub issues with a local LLM: pulls out key facts, finds likely duplicates with vector search, and suggests labels.<br>
 `Java` `Spring Boot` `Kafka` `PostgreSQL` `pgvector`
 
 ---
