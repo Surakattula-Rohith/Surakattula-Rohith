@@ -10,7 +10,7 @@ Currently **Software Development Engineer (Backend), Data Platform** at [Tracxn]
 ### 💼 Experience
 
 **Tracxn** · SDE (Backend), Data Platform · *Feb 2025 – present*
-- Build Kafka and Spring Boot pipelines that enrich and deduplicate large datasets.
+- Build Kafka and Spring Boot pipelines that enrich large datasets.
 - Run data migrations on MongoDB and tune Kafka consumers for throughput.
 - Build APIs and event-driven services for new data domains.
 
