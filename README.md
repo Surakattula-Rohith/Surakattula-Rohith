@@ -33,7 +33,7 @@ Triages GitHub issues with a local LLM: pulls out key facts, finds likely duplic
 
 ### 🧰 Tech
 
-`Java` `Spring Boot` `Kafka` `MongoDB` `PostgreSQL` `Elasticsearch` `Docker` `React`
+`Java` `Spring Boot` `Kafka` `MongoDB` `PostgreSQL` `Docker` `React`
 
 ### 🎓 Education
 
