@@ -10,9 +10,9 @@ Currently **Software Development Engineer (Backend), Data Platform** at [Tracxn]
 ### 💼 Experience
 
 **Tracxn** · SDE (Backend), Data Platform · *Feb 2025 – present*
-- Own a people-data enrichment pipeline over tens of millions of profiles: staged Kafka consumers for classification, company resolution and deduplication.
-- Tuned Kafka consumer concurrency for **16× throughput**, cutting a 5-month backfill to 5 days.
-- Built an event-driven engine for revenue and valuation multiples; **3× more acquisitions** now get a multiple.
+- Build Kafka and Spring Boot pipelines that enrich and deduplicate large datasets.
+- Run data migrations on MongoDB and tune Kafka consumers for throughput.
+- Build APIs and event-driven services for new data domains.
 
 **CGI** · Software Development Engineer · *Jul 2023 – Mar 2024*
 - Spring Boot batch jobs for daily banking transactions of 10K+ users; rebuilt a legacy module as a React dashboard.
